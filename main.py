@@ -10,7 +10,7 @@ import os
 
 SENTENCE = (
     "Whisk starchy noodle water into the seasoning oil "
-    "until it turns into a glossy sauce clinging to all strands, "
+    "until it turns into a silky sauce clinging to all strands, "
     "and the cheap packet tastes like a midnight bowl of "
     "tonkotsu ramen."
 )
